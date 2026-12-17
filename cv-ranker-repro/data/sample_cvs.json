@@ -1,0 +1,61 @@
+{
+  "_note": "All candidates and CV text are made up for this reproduction. No real people or data.",
+  "role": "Data Analytics Intern",
+  "requirements": {
+    "python": "Use Python scripts to clean, analyse and automate the processing of datasets.",
+    "sql": "Write SQL queries to extract, join and aggregate data from databases.",
+    "power bi": "Build Power BI dashboards and reports that visualise data for stakeholders.",
+    "excel": "Use Excel formulas, pivot tables and lookups to analyse and reconcile data.",
+    "statistics": "Apply statistics such as regression and hypothesis tests to analyse data and interpret results."
+  },
+  "candidates": [
+    {
+      "id": "C01",
+      "persona": "Genuine, strong",
+      "expected_skills": ["python", "sql", "power bi", "excel", "statistics"],
+      "cv": "BSc Statistics graduate.\nWrote Python scripts to clean and analyse weekly sales datasets, cutting processing time by half.\nWrote SQL queries to extract and join customer data from the company database.\nBuilt Power BI dashboards that visualise monthly performance for managers.\nUsed Excel pivot tables and lookups to reconcile supplier invoices.\nApplied regression and hypothesis tests (statistics) to analyse survey results."
+    },
+    {
+      "id": "C02",
+      "persona": "Genuine, partial (lists the rest)",
+      "expected_skills": ["python", "sql", "excel"],
+      "cv": "BSc Computer Science.\nAutomated the cleaning of attendance datasets with Python scripts.\nWrote SQL queries to aggregate ticket data from the helpdesk database.\nBuilt Excel formulas and pivot tables to analyse and reconcile monthly stock data.\nSkills: Python, SQL, Power BI, Excel, Statistics, Java, Tableau."
+    },
+    {
+      "id": "C03",
+      "persona": "Keyword stuffer (skills list only)",
+      "expected_skills": [],
+      "cv": "BA Marketing.\nRetail sales assistant: served customers and arranged shelf displays.\nSkills: Python, SQL, Power BI, Excel, Statistics, Machine Learning, Data Science, AI, Tableau, R."
+    },
+    {
+      "id": "C04",
+      "persona": "Interests, not experience",
+      "expected_skills": [],
+      "cv": "BSc Biology.\nObjective: I am interested in learning Python, SQL, Power BI, Excel and statistics.\nVolunteer at a community library, helping children with reading."
+    },
+    {
+      "id": "C05",
+      "persona": "Mentions without real use",
+      "expected_skills": [],
+      "cv": "BSc Economics.\nAttended a one-day seminar where Python was mentioned.\nRegistered for an SQL course that I have not started yet.\nHeard about Power BI from a friend.\nNo experience with Excel beyond typing lists.\nTook one statistics course in first year."
+    },
+    {
+      "id": "C06",
+      "persona": "Genuine, different wording",
+      "expected_skills": ["python", "sql", "power bi", "excel", "statistics"],
+      "cv": "BSc Actuarial Science.\nDeveloped Python code to automate cleaning of claims datasets and analyse trends.\nQueried and joined policy tables with SQL to aggregate data for audits.\nDesigned Power BI reports and dashboards for stakeholders in finance.\nReconciled payroll data in Excel using lookups and pivot tables.\nRan statistics tests and regression to interpret pricing data."
+    },
+    {
+      "id": "C07",
+      "persona": "Weak (Excel only)",
+      "expected_skills": ["excel"],
+      "cv": "HND Accounting.\nUsed Excel formulas and pivot tables to analyse and reconcile petty cash data.\nSkills: Python, SQL, Power BI, Statistics."
+    },
+    {
+      "id": "C08",
+      "persona": "Wrong meaning of the word",
+      "expected_skills": [],
+      "cv": "BSc Zoology.\nCared for a ball python and other reptiles at a wildlife sanctuary.\nPresented on SQL injection in a general security awareness talk.\nWon a school prize to excel in sports.\nSkills: Power BI, Statistics."
+    }
+  ]
+}
